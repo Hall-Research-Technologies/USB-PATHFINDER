@@ -8,7 +8,7 @@ USB Pathfinder is a diagnostic utility designed to help users troubleshoot USB c
 
 ## Download
 
-Below
+https://github.com/Hall-Research-Technologies/USB-PATHFINDER/releases
 
 ## Features
 
