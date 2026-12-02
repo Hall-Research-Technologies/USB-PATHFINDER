@@ -1,3 +1,5 @@
+<img width="256" height="156" alt="hall-research-logo" src="https://github.com/user-attachments/assets/7683dbd0-f746-4572-a442-dec987fe2531" />
+
 # Hall Research USB Pathfinder for Windows
 
 **Version 1.0 | USB topology and connectivity diagnostic utility**
@@ -6,7 +8,7 @@ USB Pathfinder is a diagnostic utility designed to help users troubleshoot USB c
 
 ## Download
 
-Visit the [Releases page](https://github.com/pmdunham/USB-PATHFINDER/releases) for the Windows v1.0 ZIP once published.
+Below
 
 ## Features
 
