@@ -1,1 +1,1 @@
-9adb55f18fcf50cc7d9782487c613d03622cc164ecc55a05421d2ab253bd0f1a  USB-Pathfinder-Windows-v1.0.zip
+4df2bf41a3498a4e750206bc271eddde12e0b63160f0f5ecf5442adf0ebd25e8  USB-Pathfinder-Windows-v1.0-VBS1.zip
